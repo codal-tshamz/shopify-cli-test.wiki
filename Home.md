@@ -1,11 +1,21 @@
 Summary of current version present in environments.
+
 RELEASE_BRANCH: release-1.102.2
+
 SHOPTEST2_0: 05fb867-2025-02-04
+
 DEVELOP: 33eec62-2025-03-24
+
 SANDBOX: release-v1.85.305
+
 PRODUCTION: v3.7.1
+
 PRODUCTIMPORT: 33eec62-2025-03-24
+
 CANADADEV: 33eec62-2025-03-24
+
 CANADASTG: canada-release-v2.0.257
+
 CANADAPROD: v-3.7.1
+
 LOCAL: 4bd97fb-2024-03-05
